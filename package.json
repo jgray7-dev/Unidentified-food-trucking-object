@@ -1,0 +1,38 @@
+{
+  "name": "unidentified-food-trucking-object",
+  "productName": "Unidentified Food-Trucking Object",
+  "version": "0.1.0",
+  "description": "An alien chef runs a food truck out of a UFO.",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "web": "node tools/serve.mjs",
+    "build:web": "node tools/build-web.mjs",
+    "test:smoke": "node tools/smoke-test.mjs",
+    "export:models": "node tools/export-models/run.mjs",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux",
+    "dist:all": "electron-builder --mac --win --linux"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.50.0"
+  },
+  "build": {
+    "appId": "com.jgray7.ufto",
+    "productName": "Unidentified Food-Trucking Object",
+    "directories": { "output": "dist" },
+    "files": ["electron/**", "game/**", "package.json", "node_modules/three/build/three.min.js", "node_modules/@fontsource/**"],
+    "mac": { "category": "public.app-category.games", "target": [{ "target": "dir", "arch": ["universal"] }] },
+    "win": { "target": [{ "target": "dir", "arch": ["x64"] }] },
+    "linux": { "target": [{ "target": "dir", "arch": ["x64"] }], "category": "Game" }
+  }
+}

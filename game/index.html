@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Unidentified Food-Trucking Object</title>
+<!-- fonts are bundled (offline-friendly); tools/build-web.mjs swaps these for Google Fonts in the single-file web build -->
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/bungee/400.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div id="topleft"><div id="hpbar"><div id="hpfill"></div><div id="hptext"></div></div><div id="money">$0</div></div>
+  <div id="loc"></div><div id="inv"></div><div id="quests"></div>
+  <div id="crosshair" style="display:none"></div><div id="heat"><div id="heatfill"></div></div><div id="prompt"></div>
+  <div id="tickets"></div><div id="held"></div><div id="weapons"></div>
+  <div id="scope"></div>
+  <div id="clickhint" style="display:none">Click to look around</div>
+</div>
+<div id="vignette"></div><div id="floaters"></div><div id="toasts"></div>
+<div id="touch"><div id="t-joy"><div id="t-knob"></div></div><div class="tb" id="t-fire">FIRE</div><div class="tb" id="t-jump">JUMP</div><div class="tb" id="t-use">USE</div><div class="tb" id="t-down">▼</div><div class="tb" id="t-map">MAP</div><div class="tb" id="t-menu">☰</div><div class="tb" id="t-swap">⇄</div><div class="tb" id="t-scope">🔭</div></div>
+<div id="death"></div><div id="fade"></div><div id="modals"></div>
+<script src="../node_modules/three/build/three.min.js"></script>
+<script src="src/platform.js"></script>
+<script src="src/data.js"></script>
+<script src="src/models.js"></script>
+<script src="src/models2.js"></script>
+<script src="src/models3.js"></script>
+<script src="src/models4.js"></script>
+<script src="src/models5.js"></script>
+<script src="src/game.js"></script>
+<script src="src/dungeon.js"></script>
+<script src="src/kitchen.js"></script>
+<script src="src/weapons.js"></script>
+<script src="src/creatures.js"></script>
+<script src="src/interiors.js"></script>
+<script src="src/boot.js"></script>
+</body>
+</html>

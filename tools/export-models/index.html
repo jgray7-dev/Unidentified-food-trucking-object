@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head>
+<script type="importmap">{"imports":{"three":"../../node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<script type="module">
+import * as T from 'three';
+import { GLTFExporter } from '../../node_modules/three/examples/jsm/exporters/GLTFExporter.js';
+window.THREE = T; window.GLTFExporter = GLTFExporter;
+const files = ['catalog.js', 'stubs.js', '../../game/src/data.js', '../../game/src/models.js', '../../game/src/models2.js', '../../game/src/models3.js', '../../game/src/models4.js', '../../game/src/models5.js'];
+for (const f of files) { await new Promise((res, rej) => { const s = document.createElement('script'); s.src = f; s.onload = res; s.onerror = rej; document.body.appendChild(s); }); }
+window.READY = true;
+</script></body></html>
